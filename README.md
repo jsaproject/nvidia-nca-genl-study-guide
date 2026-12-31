@@ -2,7 +2,7 @@
 
 Focused technical notes, domain weights, and NVIDIA stack mappings for the **NVIDIA-Certified Associate: Generative AI and LLMs (`NCA-GENL`)** certification.
 
-> Want to benchmark your readiness? Try **[20 free NCA-GENL practice questions on PassIT](https://passitstudy.com/en/demo/nvidia_nca_genl/#demo)** (no sign-up, instant explanations and domain score breakdown). Also available in [Spanish](https://passitstudy.com/certifications/nvidia_nca_genl/) and [Portuguese](https://passitstudy.com/pt-br/certifications/nvidia_nca_genl/).
+> Want to benchmark your readiness? Try **[20 free NCA-GENL practice questions on PassIT](https://passitstudy.com/en/exam/nvidia_nca_genl/)** (no sign-up, instant explanations and domain score breakdown). Also available in [Spanish](https://passitstudy.com/certifications/nvidia_nca_genl/) and [Portuguese](https://passitstudy.com/pt-br/certifications/nvidia_nca_genl/).
 
 ## Exam Snapshot
 
@@ -100,7 +100,7 @@ NeMo Guardrails sits around LLM applications to keep conversations within define
 ## Practice More
 
 - Explained sample questions (no sign-up): **[Read NCA-GENL practice questions](https://passitstudy.com/en/certifications/nvidia_nca_genl/practice/)** ([ES](https://passitstudy.com/certifications/nvidia_nca_genl/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/nvidia_nca_genl/practice/))
-- Free 20-question timed mock exam: **[Start free NCA-GENL practice exam](https://passitstudy.com/en/demo/nvidia_nca_genl/#demo)**
+- Free 20-question timed mock exam: **[Start free NCA-GENL practice exam](https://passitstudy.com/en/exam/nvidia_nca_genl/)**
 - Full NCA-GENL blueprint and study pack (498 explained questions, flashcards, cheatsheet, and guide in EN/ES/PT, €2.99 one-time for this certification): **[PassIT NCA-GENL page](https://passitstudy.com/en/certifications/nvidia_nca_genl/)**
 
 ## Related Free Study Guides
